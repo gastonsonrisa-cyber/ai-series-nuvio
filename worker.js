@@ -1,14 +1,314 @@
-
 const ADDON_ID = "org.aiseries.nuvio";
 
 const SERIES = [
-  // Acá iremos agregando las series reales y sus episodios verificados.
-  // No agregues enlaces inventados.
+  {
+    id: "hidden-agenda",
+    name: "Hidden Agenda",
+    poster: "https://i.ytimg.com/vi/G4RBkiaM6Uo/hqdefault.jpg",
+    description: "Thriller de ciencia ficción creado con IA por Dave May Films. Un hombre transformado inicia un viaje por territorios desconocidos y misiones secretas.",
+    genres: ["Suspense", "Misterio", "Ciencia ficción"],
+    episodes: [
+  {
+    "id": "ais:hidden-agenda:1",
+    "title": "Hidden Agenda — Episodio 1",
+    "season": 1,
+    "episode": 1,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=G4RBkiaM6Uo"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:2",
+    "title": "Hidden Agenda — Episodio 2",
+    "season": 1,
+    "episode": 2,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=gbhtIhygGHQ"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:3",
+    "title": "Hidden Agenda — Episodio 3",
+    "season": 1,
+    "episode": 3,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=pup50Gf8HH4"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:4",
+    "title": "Hidden Agenda — Episodio 4",
+    "season": 1,
+    "episode": 4,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=yyOgncbMpsI"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:5",
+    "title": "Hidden Agenda — Episodio 5",
+    "season": 1,
+    "episode": 5,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=5Bc7wVkZLrA"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:6",
+    "title": "Hidden Agenda — Episodio 6",
+    "season": 1,
+    "episode": 6,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=rhRQB8bL1RQ"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:7",
+    "title": "Hidden Agenda — Episodio 7",
+    "season": 1,
+    "episode": 7,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=TrxGbnH0xJU"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:8",
+    "title": "Hidden Agenda — Episodio 8",
+    "season": 1,
+    "episode": 8,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=bmov50GmYLQ"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:9",
+    "title": "Hidden Agenda — Episodio 9",
+    "season": 1,
+    "episode": 9,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=wFasNO-PjUY"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:10",
+    "title": "Hidden Agenda — Episodio 10",
+    "season": 1,
+    "episode": 10,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=st3w0Xlph0Q"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:11",
+    "title": "Hidden Agenda — Episodio 11",
+    "season": 1,
+    "episode": 11,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=Ji_p8sOvQos"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:12",
+    "title": "Hidden Agenda — Episodio 12",
+    "season": 1,
+    "episode": 12,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=7977HmNMoeQ"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:13",
+    "title": "Hidden Agenda — Episodio 13",
+    "season": 1,
+    "episode": 13,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=cp8uFetnP6I"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:14",
+    "title": "Hidden Agenda — Episodio 14",
+    "season": 1,
+    "episode": 14,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=lfc3clOvOAA"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:15",
+    "title": "Hidden Agenda — Episodio 15",
+    "season": 1,
+    "episode": 15,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=npIbvvim5qM"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:16",
+    "title": "Hidden Agenda — Episodio 16",
+    "season": 1,
+    "episode": 16,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=T1dNRlFeO2I"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:17",
+    "title": "Hidden Agenda — Episodio 17",
+    "season": 1,
+    "episode": 17,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=4VSn-Qp_P38"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:18",
+    "title": "Hidden Agenda — Episodio 18",
+    "season": 1,
+    "episode": 18,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=YNjpqlR-kqw"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:19",
+    "title": "Hidden Agenda — Episodio 19",
+    "season": 1,
+    "episode": 19,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=Z1dDAumnfro"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:20",
+    "title": "Hidden Agenda — Episodio 20",
+    "season": 1,
+    "episode": 20,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=wXKm_rs1O5g"
+      }
+    ]
+  },
+  {
+    "id": "ais:hidden-agenda:21",
+    "title": "Hidden Agenda — Episodio 21",
+    "season": 1,
+    "episode": 21,
+    "overview": "Episodio de la serie web de ciencia ficción y suspense creada por Dave May Films con IA.",
+    "sources": [
+      {
+        "name": "YouTube · Dave May Films",
+        "language": "Audio original (inglés)",
+        "url": "https://www.youtube.com/watch?v=TahGqfszIr0"
+      }
+    ]
+  }
+]
+  }
 ];
 
 const manifest = {
   id: ADDON_ID,
-  version: "1.0.0",
+  version: "1.0.1",
   name: "AI SERIES",
   description: "Catálogo de miniseries y dramas creados con inteligencia artificial.",
   resources: ["catalog", "meta", "stream"],
@@ -57,7 +357,7 @@ export default {
     }
 
     const catalogMatch = path.match(
-      /^\/catalog\/series\/ai-series(?:\/[^/]+)?\.json$/
+      /^\\/catalog\\/series\\/ai-series(?:\\/[^/]+)?\\.json$/
     );
 
     if (catalogMatch) {
@@ -74,15 +374,13 @@ export default {
     }
 
     const metaMatch = path.match(
-      /^\/meta\/series\/(ais:[^/]+)\.json$/
+      /^\\/meta\\/series\\/(ais:[^/]+)\\.json$/
     );
 
     if (metaMatch) {
-      const series = findSeries(metaMatch[1]);
+      const series = findSeries(decodeURIComponent(metaMatch[1]));
 
-      if (!series) {
-        return json({ meta: null });
-      }
+      if (!series) return json({ meta: null });
 
       return json({
         meta: {
@@ -105,23 +403,18 @@ export default {
     }
 
     const streamMatch = path.match(
-      /^\/stream\/series\/(.+)\.json$/
+      /^\\/stream\\/series\\/(.+)\\.json$/
     );
 
     if (streamMatch) {
       const videoId = decodeURIComponent(streamMatch[1]);
 
       for (const series of SERIES) {
-        const episode = (series.episodes || []).find(
-          item => item.id === videoId
-        );
+        const episode = (series.episodes || []).find(item => item.id === videoId);
 
         if (episode) {
           const streams = (episode.sources || [])
-            .filter(source =>
-              source.url &&
-              /^https?:\/\//i.test(source.url)
-            )
+            .filter(source => source.url && /^https?:\\/\\//i.test(source.url))
             .map(source => ({
               name: source.name || "Fuente externa",
               title: source.language || "Abrir episodio",
