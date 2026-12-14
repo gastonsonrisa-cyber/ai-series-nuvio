@@ -356,11 +356,7 @@ export default {
       return json(manifest);
     }
 
-    const catalogMatch = path.match(
-      /^\\/catalog\\/series\\/ai-series(?:\\/[^/]+)?\\.json$/
-    );
-
-    if (catalogMatch) {
+    if (path.startsWith("/catalog/series/ai-series") && path.endsWith(".json")) {
       return json({
         metas: SERIES.map(series => ({
           id: `ais:${series.id}`,
@@ -373,12 +369,10 @@ export default {
       });
     }
 
-    const metaMatch = path.match(
-      /^\\/meta\\/series\\/(ais:[^/]+)\\.json$/
-    );
-
-    if (metaMatch) {
-      const series = findSeries(decodeURIComponent(metaMatch[1]));
+    const metaPrefix = "/meta/series/";
+    if (path.startsWith(metaPrefix) && path.endsWith(".json")) {
+      const seriesId = decodeURIComponent(path.slice(metaPrefix.length, -5));
+      const series = findSeries(seriesId);
 
       if (!series) return json({ meta: null });
 
@@ -402,19 +396,23 @@ export default {
       });
     }
 
-    const streamMatch = path.match(
-      /^\\/stream\\/series\\/(.+)\\.json$/
-    );
-
-    if (streamMatch) {
-      const videoId = decodeURIComponent(streamMatch[1]);
+    const streamPrefix = "/stream/series/";
+    if (path.startsWith(streamPrefix) && path.endsWith(".json")) {
+      const videoId = decodeURIComponent(path.slice(streamPrefix.length, -5));
 
       for (const series of SERIES) {
         const episode = (series.episodes || []).find(item => item.id === videoId);
 
         if (episode) {
           const streams = (episode.sources || [])
-            .filter(source => source.url && /^https?:\\/\\//i.test(source.url))
+            .filter(source => {
+              try {
+                const parsed = new URL(source.url);
+                return parsed.protocol === "https:" || parsed.protocol === "http:";
+              } catch {
+                return false;
+              }
+            })
             .map(source => ({
               name: source.name || "Fuente externa",
               title: source.language || "Abrir episodio",
